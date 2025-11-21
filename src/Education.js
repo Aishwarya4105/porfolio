@@ -6,7 +6,7 @@ function Education(){
         <div className="page edu-page">
             <h1>Education</h1>
             <div className="edu-card">
-                <h2>B.Tech | Computer Science</h2>
+                <h2>BCA | Computer Science</h2>
                 <p>Mangalore University (2023-2026)</p>
             </div>
 
