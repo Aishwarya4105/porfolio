@@ -1,13 +1,14 @@
 import React from "react";
 import {Link} from "react-router-dom";
+import './App.css';
 
 function Navbar(){
     return(
         <nav className="navbar">
-            <div className="logo">nishan</div>
+            <div className="logo">Aishwarya</div>
             <ul className="nav-links">
                 <li><Link to="/">home</Link></li>
-                <li><Link to="/about">about</Link></li>
+                <li><Link to="/Education">about</Link></li>
                 <li><Link to="/contact">contact</Link></li>
             </ul>
         </nav>

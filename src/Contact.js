@@ -1,24 +1,19 @@
 import React, {useState} from "react";
 import "./App.css";
-
-
-
 function Contact(){
     const [name, setName] = useState("");
     const [contact, setContact] = useState("");
     const [message, setMessage] = useState("");
     const [success, setSuccess] = useState("");
-
-    const handleSubmit=(e)=>{
+const handleSubmit=(e)=>{
         e.preventDefault();
-        if(name===""||contact===""||message==""){
+        if(name===""||contact===""||message===""){
             setSuccess("Please fill all the fields!");
             return;
         }else{
             setSuccess("Message submitted successfully!");
         }
     };
-    
     return(
         <div className="page contact-page">
             <h1>Contact Me</h1>
@@ -29,7 +24,7 @@ function Contact(){
                 <label>Contact Number</label>
                 <input type="text" value={contact} onChange={(e)=>setContact(e.target.value)}/>
 
-                <label>Contact Number</label>
+                <label>Message</label>
                 <input type="text" value={message} onChange={(e)=>setMessage(e.target.value)}/>
 
                 <button type="submit">submit</button>

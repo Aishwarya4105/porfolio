@@ -7,12 +7,12 @@ function Education(){
             <h1>Education</h1>
             <div className="edu-card">
                 <h2>B.Tech | Computer Science</h2>
-                <p>Nitte University (2022-2026)</p>
+                <p>Mangalore University (2023-2026)</p>
             </div>
 
             <div className="edu-card">
                 <h2>PUC | PCMB</h2>
-                <p>Nitte University (2020-2022)</p>
+                <p>GPUC Belmannu(2021-2023)</p>
             </div>
         </div>
     )
